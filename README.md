@@ -36,3 +36,41 @@ Local retrieval system with exact cited excerpts, hybrid keyword + embedding sea
 </details>
 
 <details>
+<summary><b>🌾 FarmSense</b> — Sell, Hold or Sell Partially? AI advice for farmers</summary>
+<br/>
+
+Crop-disease diagnosis from photos, combined with weather and market-price trends, in Kannada and Hindi. Built in an 8-hour hackathon.
+
+`FastAPI` `React` `TypeScript` `GPT-4o-mini` · <a href="https://github.com/Anm0l-17/FarmSense">View repo →</a>
+</details>
+
+<details>
+<summary><b>🧬 BIS_Lab</b> — 7 nature-inspired optimisation algorithms</summary>
+<br/>
+
+Genetic algorithm, particle swarm, ant colony, cuckoo search, grey wolf and more, with outputs from each run.
+
+`Python` · <a href="https://github.com/Anm0l-17/BIS_Lab">View repo →</a>
+</details>
+
+---
+
+## 🛠️ Toolbox
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=py,cpp,java,js,ts,react,nodejs,fastapi,mysql,mongodb,sqlite,docker,git,pandas,numpy,sklearn&perline=8" alt="Skills" />
+</div>
+
+---
+
+## 📈 Activity
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=Anm0l-17&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=110&section=footer" width="100%" alt="footer" />
+
+</div>
